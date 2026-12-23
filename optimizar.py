@@ -1,8 +1,9 @@
 import os
 from PIL import Image
 
-input_folder = "images_original"
-output_folder = "images"
+base_dir = os.path.dirname(os.path.abspath(__file__))
+input_folder = os.path.join(base_dir, "images-or")
+output_folder = os.path.join(base_dir, "images")
 max_size = (1200, 1200) # Este es el truco mágico, ninguna foto será gigantesca
 
 if not os.path.exists(output_folder):
